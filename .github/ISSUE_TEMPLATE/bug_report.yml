@@ -1,0 +1,41 @@
+name: Помилка / Bug report
+description: Повідомити про проблему в ТЕХНіКА / Report a TEHNIKA problem
+body:
+  - type: markdown
+    attributes:
+      value: "Не додавайте паролі, SN, повні IP або особисті дані. / Do not include passwords, serial numbers, full IP addresses or personal data."
+  - type: input
+    id: app_version
+    attributes:
+      label: Версія застосунку / App version
+      placeholder: 0.1.2
+    validations:
+      required: true
+  - type: input
+    id: phone
+    attributes:
+      label: Телефон та Android / Phone and Android
+    validations:
+      required: true
+  - type: input
+    id: hardware
+    attributes:
+      label: Інвертор/логер або демо / Inverter/logger or demo
+  - type: textarea
+    id: steps
+    attributes:
+      label: Кроки відтворення / Steps to reproduce
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Очікуваний результат / Expected result
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Фактичний результат / Actual result
+    validations:
+      required: true
