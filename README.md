@@ -8,7 +8,7 @@
 - [Історія версій / Changelog](CHANGELOG.md)
 - [Як повідомити про помилку / Support guide](SUPPORT.md)
 
-Поточна тестова версія: **0.1.2**, Android 8+. Підготовка до першого закритого тесту Google Play. Посилання на Play буде додано після його доступності. Current test version: **0.1.2**, Android 8+. Preparing for Google Play closed testing; a Play link will be added when available.
+Google Play: **закритий тест 0.1.2 працює**. Оновлення **0.1.3 з автопошуком підготовлено**, але ще потребує завантаження та публікації в тестовому каналі. Android 8+. / Google Play closed testing for 0.1.2 is running. Update 0.1.3 with automatic discovery is prepared and awaits upload and publication to the testing track.
 
 ## Можливості / Features
 
@@ -18,7 +18,9 @@
 - Українська й англійська / Ukrainian and English.
 - Classic, ТЕХНіКА та 3D; світлий/темний/авто / Classic, TEHNIKA and 3D, light/dark/auto.
 
-Для реального підключення потрібні IP й серійний номер саме логера, стандартний порт 8899. Підтримка всіх моделей не заявляється. Real monitoring requires the logger IP and serial number; default port 8899. Support for every model is not claimed.
+У 0.1.3: «Знайти інвертор» перевіряє поточну локальну мережу; оберіть знайдений логер, перевірте IP/SN та підтвердьте підключення. SN із назви пристрою позначається непідтвердженим. Ручне введення збережено, стандартний порт 8899. Сусідні Wi-Fi мережі не скануються. / In 0.1.3, Find inverter searches the current local network. Select a logger, verify IP/SN and confirm. SN derived from a device name is marked unverified. Manual entry remains available, default port 8899. Nearby Wi-Fi networks are not scanned.
+
+Сумісний SolarMan V5 та підтримуваний профіль обов’язкові. Підтримка всіх моделей не заявляється. / A compatible SolarMan V5 logger and supported inverter profile are required; compatibility with every model is not claimed.
 
 ## Про цей репозиторій / Repository scope
 
