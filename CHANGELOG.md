@@ -1,6 +1,18 @@
 # Історія змін / Changelog
 
-## 0.1.3 — 2026-12-03 — підготовлено / prepared
+## 0.1.4 — 2026-12-03 — підготовлено / prepared
+
+Ця збірка замінює підготовлену 0.1.3 після повторної перевірки. Публікація оновлення в Google Play очікується.
+
+- Результати пошуку прив’язані до конкретної Wi-Fi мережі, локальної IP-адреси й маски. Зміна мережі або вихід у фон скидає також завершені результати.
+- Перед підключенням повторно перевіряється чинність вибраного результату; перше з’єднання використовує саме мережу пошуку.
+- Старі статуси, телеметрія й запити дозволу не затирають нову форму та не відкривають скасовані діалоги.
+- Виправлено приймання звичайних адрес .0/.255 у підмережах ширших за /24; справжні мережеву та широкомовну адреси сканер виключає.
+- Збережено FC03, package ID, ключ, дані та вигляд публічного застосунку. Додано регресійні перевірки; верифікатор артефактів читає поточну версію з manifest.
+
+English: Supersedes prepared 0.1.3 after a second review. Search results belong to one Wi-Fi link and are revalidated before connection; backgrounding or a link change invalidates completed results too. Old telemetry, status and permission events no longer interfere with a new form. Fixed valid .0/.255 host addresses on wider subnets. Read-only scope, package, signing key and stored data are retained. Google Play publication is pending.
+
+## 0.1.3 — 2026-12-03 — замінено 0.1.4 / superseded by 0.1.4
 
 - Автопошук SolarMan V5 у поточній локальній Wi-Fi мережі; перебіг, скасування й повторний пошук.
 - Результати розрізняють підтверджений логер, можливий пристрій та SN із DNS-назви. Збережений інвертор позначається окремо.
@@ -26,3 +38,4 @@ English: Added Ukrainian/English language selection. Simplified appearance contr
 - Стійкіша обробка помилок, деморежим без обладнання.
 
 English: Improved appearance and settings layout, 10-second polling, cached readings with 30/60-second freshness thresholds, connection error handling and a hardware-free demo.
+
