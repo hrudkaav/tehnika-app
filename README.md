@@ -1,6 +1,6 @@
 # ТЕХНіКА / TEHNIKA
 
-Безкоштовний Android-застосунок для локального моніторингу сумісного інвертора через логер SolarMan V5. Лише читання, без акаунта й хмарного сервісу розробника. Free, read-only local inverter monitoring for Android with a compatible SolarMan V5 logger.
+Безкоштовний Android-застосунок для локального моніторингу сумісного інвертора через сумісний логер. Лише читання, без акаунта й хмарного сервісу розробника. Free, read-only local inverter monitoring for Android with a compatible logger.
 
 - Сайт / Website: https://hrudkaav.github.io/tehnika-app/
 - Privacy policy (UK/EN): https://hrudkaav.github.io/tehnika-app/privacy/
@@ -8,7 +8,7 @@
 - [Історія версій / Changelog](CHANGELOG.md)
 - [Як повідомити про помилку / Support guide](SUPPORT.md)
 
-Google Play: **закритий тест 0.1.2 працює**. Оновлення **0.1.4 з автопошуком підготовлено**, але ще потребує завантаження та публікації в тестовому каналі. Android 8+. / Google Play closed testing for 0.1.2 is running. Update 0.1.4 with automatic discovery is prepared and awaits upload and publication to the testing track.
+Google Play: **закритий тест працює**. Збірка **0.1.7** підготовлена й очікує підпису, у Google Play її ще не опубліковано. Android 8+. / Closed testing is running. Android 0.1.7 is built, pending signing and not yet published to Google Play.
 
 ## Можливості / Features
 
@@ -20,7 +20,7 @@ Google Play: **закритий тест 0.1.2 працює**. Оновленн�
 
 У 0.1.4: «Знайти інвертор» перевіряє поточну локальну мережу; оберіть знайдений логер, перевірте IP/SN та підтвердьте підключення. SN із назви пристрою позначається непідтвердженим. Ручне введення збережено, стандартний порт 8899. Сусідні Wi-Fi мережі не скануються. / In 0.1.4, Find inverter searches the current local network. Select a logger, verify IP/SN and confirm. SN derived from a device name is marked unverified. Manual entry remains available, default port 8899. Nearby Wi-Fi networks are not scanned.
 
-Сумісний SolarMan V5 та підтримуваний профіль обов’язкові. Підтримка всіх моделей не заявляється. / A compatible SolarMan V5 logger and supported inverter profile are required; compatibility with every model is not claimed.
+У 0.1.7 також додано Modbus TCP, ручний вибір профілю та разове зчитування показників у списку сутностей. Потрібен сумісний логер і підтримуваний профіль. / 0.1.7 adds Modbus TCP, manual profile selection and a one-time entity snapshot. A compatible logger and supported profile are required.
 
 ## Про цей репозиторій / Repository scope
 
