@@ -1,13 +1,21 @@
 # Історія змін / Changelog
 
-## 0.1.7 — 2026-12-04 — зібрано, очікує підпису / built, pending signing
+## 0.1.7 — 2026-12-04 — підписано для закритого тесту / signed for closed testing
 
 - Додано локальний Modbus TCP. Відкритий порт 8089 означає можливий пристрій, а не підтверджений інвертор. SolarMan V5 і ручне підключення збережено.
 - Для розпізнаних однофазних 10 і 12 кВт автоматично обирається Mod 1. Профіль можна змінити вручну. Якщо кількість MPPT невідома, основні показники залишаються доступними, а PV не підміняється нулем.
 - Три плитки отримали лаймову підсвітку. Список сутностей один раз підвантажує доступні значення під час відкриття і зберігає знімок до закриття.
-- Читання регістрів залишається FC03. Автоматичні перевірки пройдено, тест на фізичному D-логері ще попереду. Ця версія ще не завантажена в Google Play.
+- Читання регістрів залишається FC03. Автоматичні перевірки пройдено, тест на фізичному D-логері ще попереду. Збірку 8 підписано ключем завантаження 0.1.6. Файл ReTrace вкладено в AAB. Наступний крок — надсилання через Play Console.
 
-English: Added local, read-only Modbus TCP, improved 10/12 kW single-phase profile selection and added a one-time snapshot for the entity picker. Three dashboard indicators have new lime outlines. APK/AAB were built and await signing. No Google Play release has been made.
+English: Added local, read-only Modbus TCP, improved 10/12 kW single-phase profile selection and added a one-time snapshot for the entity picker. Three dashboard indicators have new lime outlines. The AAB and APK are signed with the same upload key as 0.1.6. The AAB includes the R8 mapping and is ready to submit to the Alpha track.
+
+| Файл збірки 8 | SHA-256 |
+| --- | --- |
+| `TEHNIKA-0.1.7.aab` | `5e86996f2d1970e711810c7445905b7039f2742628182d1b7ae8789b494a7145` |
+| `TEHNIKA-0.1.7-mapping.txt` | `ba9819696dd61c5aa0c45cafd49afa7bae988a8ea4010558f92b2d6d68ca3c8d` |
+| `TEHNIKA-0.1.7-release-source.zip` | `6d00e368dbd7df880366008a64ddeafaa4a5421ffada9ed8c0fc0c10a74d0f3c` |
+
+[Функції, протоколи й тестові приклади для iOS](docs/IOS-HANDOFF.md)
 
 ## 0.1.4 — 2026-12-03 — підготовлено / prepared
 

@@ -6,9 +6,10 @@
 - Privacy policy (UK/EN): https://hrudkaav.github.io/tehnika-app/privacy/
 - Підтримка / Support: hrudkaauto@gmail.com
 - [Історія версій / Changelog](CHANGELOG.md)
+- [Android 0.1.7 для розробників iOS / iOS handoff](docs/IOS-HANDOFF.md)
 - [Як повідомити про помилку / Support guide](SUPPORT.md)
 
-Google Play: **закритий тест працює**. Збірка **0.1.7** підготовлена й очікує підпису, у Google Play її ще не опубліковано. Android 8+. / Closed testing is running. Android 0.1.7 is built, pending signing and not yet published to Google Play.
+Google Play: **закритий тест працює**. Збірку **0.1.7 (8)** підписано й підготовлено до надсилання в трек **Alpha**. Android 8+. / Closed testing is running. Android 0.1.7 (8) is signed and ready for submission to Alpha.
 
 ## Можливості / Features
 
