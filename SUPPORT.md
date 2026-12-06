@@ -23,3 +23,8 @@ Email: **hrudkaauto@gmail.com**. Або створіть Issue / Or open an Issu
 
 
 Після перемикання Wi-Fi або повернення з налаштувань натисніть «Повторити пошук». Старий вибір скидається, щоб не підключитися за результатами іншої мережі. / After switching Wi-Fi or returning from Android settings, tap Repeat search. Previous results are invalidated to avoid using a result from another network.
+
+### Android 0.1.8
+Новий логер Modbus TCP шукається на порту 8899, початковий Unit ID 1. Раніше збережений нестандартний порт використовується при повторному підключенні. Шестерня → Налаштування АКБ або Режим роботи відкриває перегляд FC03. Позначка «Збережено» містить час останнього успішного читання. Поле, якого немає в поточному профілі, показується як недоступне.
+
+Modbus TCP discovery uses port 8899 for new loggers, with Unit ID 1 by default. Saved connections retain their custom port. Use the gear menu for read-only battery and work mode settings. Saved values are timestamped, and fields unavailable in the current profile are marked.

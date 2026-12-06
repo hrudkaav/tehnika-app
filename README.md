@@ -6,10 +6,12 @@
 - Privacy policy (UK/EN): https://hrudkaav.github.io/tehnika-app/privacy/
 - Підтримка / Support: hrudkaauto@gmail.com
 - [Історія версій / Changelog](CHANGELOG.md)
-- [Android 0.1.7 для розробників iOS / iOS handoff](docs/IOS-HANDOFF.md)
+- [Android 0.1.8 для розробників iOS / iOS handoff](docs/IOS-HANDOFF.md)
 - [Як повідомити про помилку / Support guide](SUPPORT.md)
 
-Google Play: **закритий тест працює**. Збірку **0.1.7 (8)** підписано й підготовлено до надсилання в трек **Alpha**. Android 8+. / Closed testing is running. Android 0.1.7 (8) is signed and ready for submission to Alpha.
+Google Play: **закритий тест працює**. Збірку **0.1.8 (9)** підписано й підготовлено до надсилання в трек **Alpha**. Android 8+. / Closed testing is running. Android 0.1.8 (9) is signed and ready for submission to Alpha.
+
+У збірці 9 доступні шість плиток показників, перегляд налаштувань АКБ та режиму роботи, палітра «Крига» і пошук Modbus TCP на порту 8899. / Build 9 adds six reading tiles, read-only battery and work mode pages, the Ice palette and Modbus TCP discovery on port 8899.
 
 ## Можливості / Features
 
