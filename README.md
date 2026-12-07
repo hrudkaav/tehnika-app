@@ -6,12 +6,12 @@
 - Privacy policy (UK/EN): https://hrudkaav.github.io/tehnika-app/privacy/
 - Підтримка / Support: hrudkaauto@gmail.com
 - [Історія версій / Changelog](CHANGELOG.md)
-- [Android 0.1.10 для розробників iOS / iOS handoff](docs/IOS-HANDOFF.md)
+- [Android 0.1.11 для розробників iOS / iOS handoff](docs/IOS-HANDOFF.md)
 - [Як повідомити про помилку / Support guide](SUPPORT.md)
 
-Google Play: **закритий тест працює**. Збірку **0.1.10 (11)** підписано й підготовлено до надсилання в трек **Alpha**. Android 8+. / Closed testing is running. Android 0.1.10 (11) is signed and ready for submission to Alpha.
+Google Play: **закритий тест працює**. Збірку **0.1.11 (12)** підписано й підготовлено до надсилання в трек **Alpha**. Android 8+. / Closed testing is running. Android 0.1.11 (12) is signed and ready for submission to Alpha.
 
-У 0.1.10 покращено локальний пошук SolarMan V5 та Modbus TCP, зокрема з увімкненим VPN, який дозволяє локальні з’єднання. Застосунок перевіряє сонячну потужність навіть за невідомої кількості MPPT. / Build 11 improves local discovery, including when VPN policies allow local access, and checks PV readings when the MPPT count is unknown.
+У 0.1.11 оновлено оформлення та читання генерації за входами PV1–PV4 при невідомій кількості MPPT. / Build 12 refreshes the interface and reads PV1–PV4 when the MPPT count is unknown.
 
 ## Можливості / Features
 
